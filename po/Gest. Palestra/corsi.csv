@@ -1,0 +1,4 @@
+nome,tipo,istruttore,durata,maxPartecipanti,costo,parametro1,parametro2
+Spinning,CARDIO,Mario Rossi,45,20,25.0,4,cyclette
+Sollevamento,FORZA,Luigi Bianchi,60,15,30.0,100,8
+Hatha Yoga,YOGA,Anna Verdi,90,12,20.0,hatha,principiante
